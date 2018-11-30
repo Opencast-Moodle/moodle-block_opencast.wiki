@@ -1,3 +1,15 @@
+## v3.6-r1 (2018112900)
+### Privacy API
+* Removed privacy polyfill
+* Added additional privacy interfaces
+
+### Continuous Integration
+* Introduced CI using travis
+* Fixed and automated phpunit testcases
+
+### Bug fixes
+* Fixed order of upgrade steps
+
 ## v3.5-r1 (2018102900)
 ### New features
 * Videos can be completely deleted.
