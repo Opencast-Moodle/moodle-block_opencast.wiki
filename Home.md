@@ -1,6 +1,6 @@
 This page extends the documentation of the plugin, which is listed in the README.
 
-If you want to see the change log of the different plugin versions, go to [[Change log|Change-log]]
+If you want to see the change log of the different plugin versions, go to [[Change log|Change-log]].
 
 # Configuration of the duplicate workflow
 To use the backup and restore functionality, you need to specify a duplication workflow within the moodle settings. However, there is no out of the box workflow defined in Opencast, which allows to duplicate a series. You can use and adapt the following workflow two definitions:
