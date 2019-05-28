@@ -18,6 +18,7 @@ With this feature, reusing events throughout several semesters gets much easier.
 
 ### Technical features
 * Prettified code structure of admin settings page.
+* Added behat tests for the UI.
 
 ## v3.6-r1 (2018112900)
 ### Privacy API
