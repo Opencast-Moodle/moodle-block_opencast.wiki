@@ -1,4 +1,4 @@
-## v3.7-r1 ()
+## v3.7-r1 (2019052900)
 ### Backup and Restore
 Thanks to Synergy Learning and the ETH Zürich, it is now possible to store the event ids of Opencast videos within a course backup. During restore, Opencast is triggered to create a series for the new course and copy the respective opencast events to the new course.
 With this feature, reusing events throughout several semesters gets much easier.
