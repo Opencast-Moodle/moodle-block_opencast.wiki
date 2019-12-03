@@ -1,3 +1,19 @@
+## v3.8-r1 ()
+
+
+### Metadata and upload form
+* Reworked the whole upload form.
+* Added possibility to add metadata to an event both during upload and for already existing events.
+* The metadata that can be set by the teacher can be specified in the admin interface.
+* Metadata fields can be set as required or read-only.
+* Added second stream in the upload form.
+
+### Minor changes
+* Series settings have been moved to the upper right corner to match moodle coding conventions.
+
+### New requirements
+Requires new version of tool_opencast: [v3.8-r1](https://github.com/unirz-tu-ilmenau/moodle-tool_opencast/releases/tag/v3.8-r1)
+
 ## v3.7-r1 (2019052900)
 ### Backup and Restore
 Thanks to Synergy Learning and the ETH Zürich, it is now possible to store the event ids of Opencast videos within a course backup. During restore, Opencast is triggered to create a series for the new course and copy the respective opencast events to the new course.
