@@ -1,5 +1,4 @@
-## v3.8-r1 ()
-
+## v3.8-r1 (2019112100)
 
 ### Metadata and upload form
 * Reworked the whole upload form.
