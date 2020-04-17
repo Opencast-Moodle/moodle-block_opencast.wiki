@@ -1,3 +1,14 @@
+## v3.8-r2 (2020041700)
+
+### New features
+* Integrate Opencast Studio in the Block: A new admin setting can activate a 'Record Video' button, which allows to connect to an Opencast studio installation on the opencast admin node.
+* Button for adding an LTI module: Teachers can be allowed to automatically add an LTI tool for displaying the course series within the course. A new admin setting allows to choose an external tool configuration, which is used as a default for the created LTI module.
+* New admin setting for allowed video file types: A new setting lets the admin configure, which file types are allowed for the uploaded videos.
+
+### Technical features
+* Updated list of default ACL roles within the admin setting, when first installing the plugin.
+* Change schedule of upload video scheduled task to run every minute instead of once per day at midnight.
+
 ## v3.8-r1 (2019112100)
 
 ### Metadata and upload form
