@@ -1,6 +1,6 @@
 ## v3.9-r1 (2020062600)
 
-New version is Moodle 3.9 ready and supports PHP 7.4
+New version is Moodle 3.9 ready and supports PHP 7.4. Thanks for all the contributions from the community!
 
 ### New features
 * It is now possible to delete upload jobs, while they are still in the state "ready to upload".
@@ -13,8 +13,6 @@ New version is Moodle 3.9 ready and supports PHP 7.4
 
 ### Bug fixes
 * Fixed bug in which a developer warning was displayed for Opencast Studio uploads, since they have no duration property.
-
-Thanks for all the contributions from the community!
 
 
 ## v3.8-r2 (2020041700)
