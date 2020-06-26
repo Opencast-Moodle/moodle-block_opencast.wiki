@@ -1,3 +1,22 @@
+## v3.9-r1 (2020062600)
+
+New version is Moodle 3.9 ready and supports PHP 7.4
+
+### New features
+* It is now possible to delete upload jobs, while they are still in the state "ready to upload".
+* It is now possible to restrict the changes to visibility in total or only for groups on a system level through new settings.
+
+### UI improvements
+* The index.php (Overview page) as well as the addvideo.php (Add video page) were polished. The focus is on adding explanation texts for teachers and for unifying the look and feel of the pages.
+* Added possibility to hide end date and location from overview table.
+* Fixed look of admin settings page.
+
+### Bug fixes
+* Fixed bug in which a developer warning was displayed for Opencast Studio uploads, since they have no duration property.
+
+Thanks for all the contributions from the community!
+
+
 ## v3.8-r2 (2020041700)
 
 ### New features
