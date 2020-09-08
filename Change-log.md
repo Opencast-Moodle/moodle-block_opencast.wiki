@@ -9,6 +9,9 @@
 * The setting maxuploadsize has been renamed to uploadfilelimit and moved to additional settings. It is only displayed if the chunkupload plugin is installed.
 * Fixed "Invalid signature for signature method HMAC-SHA1"
 
+### New requirement
+Requires the new version of tool_opencast (2020090700).
+
 ## v3.9-r1 (2020062600)
 
 New version is Moodle 3.9 ready and supports PHP 7.4. Thanks for all the contributions from the community!
