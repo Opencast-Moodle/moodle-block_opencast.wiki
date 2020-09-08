@@ -1,3 +1,14 @@
+## v3.9-r2 (2020090800)
+
+### New features
+* The block is not able to use the chunk upload form element offered by the plugin [local_chunkupload](https://github.com/learnweb/moodle-local_chunkupload). If the local plugin is installed the chunk upload can be offered to the teacher. This provides the advantage that the upload limit can be set without any core hack. Also the upload limit can be raised higher than the php restrictions through the settings post_max_size and upload_max_filesize.
+* It is now possible to also add an LTI episode module to the course page. During the adding of the LTI modules for an episode or an series the teacher can now be enabled to directly provide the title, an intro, the course section the LTI module should be added to and the restrictions for accessing it.
+
+### Minor changes
+* The position of error texts has been adjusted (regression of the UI redesign).
+* The setting maxuploadsize has been renamed to uploadfilelimit and moved to additional settings. It is only displayed if the chunkupload plugin is installed.
+* Fixed "Invalid signature for signature method HMAC-SHA1"
+
 ## v3.9-r1 (2020062600)
 
 New version is Moodle 3.9 ready and supports PHP 7.4. Thanks for all the contributions from the community!
