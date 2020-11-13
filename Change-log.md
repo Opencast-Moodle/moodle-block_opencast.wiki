@@ -1,3 +1,14 @@
+# v3.10-r1 (2020111300)
+
+## Features 
+* Link Videos in overview directly
+* Relabel the feature to delete the video before the transfer to Opencast 
+  * separates all strings of this feature from the strings of the permanent deletion feature.
+  * adds some explanation to the deletedraft.php page to better explain to the teacher what will happen as soon as he confirms the deletion.
+
+## Minor Fixes
+* Added linebreaks
+
 ## v3.9-r2 (2020090800)
 
 ### New features
